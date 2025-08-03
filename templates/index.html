@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cyber Shield - Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='favicon.png') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="content">
+        <!-- Website Logo -->
+        <header>
+            <div class="logo-title">
+                <img src="{{ url_for('static', filename='images/cybershield_logo.png') }}" alt="Cyber Shield Logo" class="logo-img">
+            </div>
+            <p class="subtitle">Your Protection Against Phishing Attacks</p>
+        </header>
+
+        <!-- Navigation Menu -->
+        <nav>
+            <a href="/about">About</a>
+            <a href="/contact">Contact Us</a>
+            <a href="/instructions">How to Stay Safe</a>
+        </nav>
+
+        <!-- Main Section -->
+        <main>
+            <p>Enter a URL below to check if it's safe or a phishing website.</p>
+            <form method="post" action="/predict">
+                <input type="text" name="url" placeholder="Enter website URL" required><br><br>
+                <input type="submit" value="Check URL">
+            </form>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        Cyber Shield © 2025 | Developed by Akash Deb
+    </footer>
+
+</body>
+</html>

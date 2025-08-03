@@ -1,0 +1,113 @@
+/* General body styling */
+body {
+    margin: 0;
+    padding-bottom: 60px; /* Space for footer */
+    font-family: monospace;
+    background-image: url("images/cyber_bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    text-align: center;
+}
+
+/* Header and logo styling */
+.logo-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.logo-img {
+    height: 120px;         /* Increase height */
+    width: auto;
+    image-rendering: auto; /* Keeps quality on resize */
+    filter: drop-shadow(2px 2px 4px #000000); /* Makes it stand out */
+    margin-top: 10px;
+}
+
+/* Navigation menu styling */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+
+nav a {
+    font-family: monospace;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: white;
+    border: 2px solid #87CEEB;
+    border-radius: 8px;
+    background-color: #02055c;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav a:hover {
+    background-color: #050252;
+    color: #fff;
+}
+
+/* Main content styling */
+.content {
+    background-color: transparent;
+    padding: 20px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 800px;
+    margin: 30px auto;
+    color: white;
+}
+
+/* Form input styling */
+form input[type="text"] {
+    width: 300px;
+    padding: 10px;
+    font-size: 16px;
+    font-family: monospace;
+    border: 2px solid #87CEEB;
+    border-radius: 5px;
+}
+
+form input[type="submit"] {
+    padding: 10px 20px;
+    font-family: monospace;
+    background-color: #030765;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+form input[type="submit"]:hover {
+    background-color: #0e0465;
+}
+
+/* Footer styling */
+footer {
+    background-color: transparent;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-family: monospace;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    z-index: 999;
+}
+h1 {
+    font-family: "Copperplate Gothic Bold", "Copperplate", "Arial Black", sans-serif;
+    font-size: 56px;        /* Larger for prominence */
+    font-weight: bold;      /* Ensure it's bold */
+    text-align: center;     /* Center the title */
+    margin-top: 30px;       /* Adjust spacing */
+    color: white;           /* Ensure visibility on dark background */
+    letter-spacing: 1.5px;  /* Slight spacing for elegance */
+}
